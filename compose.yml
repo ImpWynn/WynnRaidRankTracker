@@ -1,0 +1,9 @@
+services:
+  ktor-app:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      - GUILD_NAME
+      - DISCORD_WEBHOOK_URL
+    restart: unless-stopped
