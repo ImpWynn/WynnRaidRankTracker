@@ -39,6 +39,11 @@ private val raids = mutableListOf(
         name = "Nest of the Grootslangs",
         reqName = "grootslang",
         iconUrl = "https://static.wikia.nocookie.net/wynncraft_gamepedia_en/images/5/52/NestoftheGrootslangsIcon.png"
+    ),
+    Raid(
+        name = "The Wartorn Palace",
+        reqName = "fruma",
+        iconUrl = "https://wynncraft.wiki.gg/images/TheWartornPalaceIcon.png"
     )
 )
 
