@@ -118,7 +118,7 @@ private fun lbMsg(raid: Raid, oldPos: Int, newPos: Int): String {
     var hexCode = "#000000"
     val message = if (newPos < oldPos) {
         hexCode = "#00FF00"
-        "Congratulations, we've moved from #$newPos to #$oldPos for ${raid.name}!"
+        "Congratulations, we've moved from #$oldPos to #$newPos for ${raid.name}!"
     } else {
         hexCode = "#FF0000"
         "Uh oh, we've dropped from #$oldPos to #$newPos for ${raid.name}!"
